@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-stakes-kr102776300.vercel.app/sitemap.xml
